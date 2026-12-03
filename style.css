@@ -1,0 +1,17 @@
+body{
+  text-align: center;
+  font-size: 40px;
+}
+h1 {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 40px;
+}
+input {
+  border: solid;
+  border-radius: 30px;
+  padding: 10px;
+  background-color: white;
+}
+input:hover {
+  background-color: cornflowerblue;
+}
