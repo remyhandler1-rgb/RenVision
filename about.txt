@@ -1,0 +1,10 @@
+hiiiiiiiiiiiiiiiiii
+Welcome to RenVision, the free, JavaScript-based search engine
+
+RenVision was originally developed by Remy Handler in December 2026.
+If you want to see all updates, consult the update log below!
+
+v0.0a December 2, 2026 7:31 AM
+v0.1a December 2, 2026 1:20 PM
+v1.0a December 2, 2026 4:22 PM
+v1.0b December 2, 2026 4:43 PM
